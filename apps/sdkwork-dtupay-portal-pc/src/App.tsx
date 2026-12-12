@@ -11,13 +11,14 @@ import { initializePortalRuntime } from './bootstrap/runtime';
  */
 export default function App(): ReactElement {
   const runtime = useMemo(() => initializePortalRuntime(), []);
+  const environment = runtime.composition.environment;
   const route = useMemo(
     () => resolvePortalRoute(typeof window === 'undefined' ? '/' : window.location.pathname),
     [],
   );
 
   return (
-    <AppLayout environment={runtime.environment} route={route}>
+    <AppLayout environment={environment} route={route}>
       <section className="portal-hero" data-sdkwork-app-ready="true">
         <p className="portal-eyebrow">DTU Pay</p>
         <h1 className="portal-title">{route.title}</h1>
@@ -33,19 +34,19 @@ export default function App(): ReactElement {
         <dl className="portal-facts">
           <div className="portal-fact">
             <dt>Deployment profile</dt>
-            <dd>{runtime.environment.deploymentProfile}</dd>
+            <dd>{environment.deploymentProfile}</dd>
           </div>
           <div className="portal-fact">
             <dt>Lifecycle environment</dt>
-            <dd>{runtime.environment.environment}</dd>
+            <dd>{environment.environment}</dd>
           </div>
           <div className="portal-fact">
             <dt>App API base URL</dt>
-            <dd>{runtime.environment.appApiBaseUrl}</dd>
+            <dd>{environment.appApiBaseUrl}</dd>
           </div>
           <div className="portal-fact">
             <dt>Runtime target</dt>
-            <dd>{runtime.environment.runtimeTarget}</dd>
+            <dd>{environment.runtimeTarget}</dd>
           </div>
         </dl>
       </section>

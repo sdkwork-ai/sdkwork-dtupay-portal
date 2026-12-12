@@ -56,7 +56,12 @@
   "contracts": {
     "layerRole": "frontend-core",
     "publicExports": [
-      "."
+      ".",
+      "./sdk",
+      "./modules",
+      "./host",
+      "./session",
+      "./composition"
     ],
     "providedPorts": [
       {
@@ -66,6 +71,26 @@
       {
         "name": "portalRouteTable",
         "export": "."
+      },
+      {
+        "name": "portalAppSdkPort",
+        "export": "./sdk"
+      },
+      {
+        "name": "portalModuleRegistry",
+        "export": "./modules"
+      },
+      {
+        "name": "portalHostAdapter",
+        "export": "./host"
+      },
+      {
+        "name": "portalSession",
+        "export": "./session"
+      },
+      {
+        "name": "portalComposition",
+        "export": "./composition"
       }
     ],
     "requiredPorts": [],

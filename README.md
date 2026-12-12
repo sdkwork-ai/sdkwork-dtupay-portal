@@ -81,3 +81,6 @@ Standards-aligned scaffold. In place today:
 
 Not implemented yet: generated SDK clients wired to a live application API, and real IAM login.
 The renderer is a minimal shell that resolves the runtime document locally.
+
+Known alignment debt is recorded in
+[`apps/sdkwork-dtupay-portal-pc/AGENTS.md`](apps/sdkwork-dtupay-portal-pc/AGENTS.md#known-alignment-debt).

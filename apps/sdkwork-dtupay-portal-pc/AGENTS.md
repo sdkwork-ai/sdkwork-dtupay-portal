@@ -131,3 +131,18 @@ Request human review before changing:
 - [`../../docs/README.md`](../../docs/README.md)
 - [`../../docs/architecture/tech/TECH_ARCHITECTURE.md`](../../docs/architecture/tech/TECH_ARCHITECTURE.md)
 - [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md)
+
+## Known Alignment Debt
+
+1. **No `bin/` deployable-script family yet.** `MODULE_BIN_SPEC.md` section 2 keys its fleet
+   predicate to a module that carries `agent.app.config.json` at the *repository* root. This
+   repository's manifest lives at the application root (`apps/sdkwork-dtupay-portal-pc/`), so the
+   fleet audit treats the repository as a non-module and `bin/` holds only platform README cards.
+   Scaffold the nine-script family with `../sdkwork-specs/tools/scaffold-module-bin.mjs` when the
+   portal gains a container, server, or native-installer delivery surface.
+2. **Placeholder catalog media.** `agent.app.config.json#media` declares the required ICON, COVER,
+   SCREENSHOT, and PREVIEW entries with `generatedPlaceholder: true`; curated files under
+   `assets/media/` arrive with the first release-grade capture
+   (`APP_ASSETS_SPEC.md`).
+3. **No generated SDK clients and no IAM session yet.** The renderer resolves the runtime document
+   and composes ports; `AppSdkPort.clientNames` is empty and the session is anonymous.

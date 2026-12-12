@@ -6,7 +6,7 @@ it never restates a global standard body.
 - Package: `@sdkwork/dtupay-portal-pc-core` (node-package)
 - Layer role: `frontend-core`
 - Surface: `app`
-- Public exports: `.`
+- Public exports: `.`, `./sdk`, `./modules`, `./host`, `./session`, `./composition`
 
 ## Authority
 

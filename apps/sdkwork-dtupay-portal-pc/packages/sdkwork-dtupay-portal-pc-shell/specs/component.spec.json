@@ -58,10 +58,12 @@
     "requiredPorts": [
       {
         "name": "portalRuntimeConfig",
+        "export": ".",
         "from": "@sdkwork/dtupay-portal-pc-core"
       },
       {
         "name": "portalUiPrimitives",
+        "export": ".",
         "from": "@sdkwork/dtupay-portal-pc-commons"
       }
     ],

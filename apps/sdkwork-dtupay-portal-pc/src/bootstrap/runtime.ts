@@ -5,12 +5,16 @@
  * the renderer and any later SDK client construction share one environment.
  */
 
-import { parseRuntimeEnvironment, type PortalRuntimeEnvironment } from '@sdkwork/dtupay-portal-pc-core';
+import {
+  composePortalRuntime,
+  parseRuntimeEnvironment,
+  type PortalRuntimeComposition,
+} from '@sdkwork/dtupay-portal-pc-core';
 
 import { readRuntimeEnvironmentDocument } from './environment';
 
 export interface PortalRuntimeBundle {
-  readonly environment: PortalRuntimeEnvironment;
+  readonly composition: PortalRuntimeComposition;
   readonly resolvedAt: string;
 }
 
@@ -25,8 +29,9 @@ let cachedBundle: PortalRuntimeBundle | null = null;
 export function initializePortalRuntime(): PortalRuntimeBundle {
   if (cachedBundle !== null) return cachedBundle;
   const document = readRuntimeEnvironmentDocument();
+  const environment = parseRuntimeEnvironment(document);
   cachedBundle = Object.freeze({
-    environment: parseRuntimeEnvironment(document),
+    composition: composePortalRuntime(environment),
     resolvedAt: new Date().toISOString(),
   });
   return cachedBundle;

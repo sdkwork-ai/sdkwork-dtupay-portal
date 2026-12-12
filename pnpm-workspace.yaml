@@ -1,0 +1,28 @@
+packages:
+  # Application roots. The repository root owns the single pnpm workspace
+  # (SDKWORK_WORKSPACE_SPEC.md section 1.1); app roots never carry an
+  # overlapping pnpm-workspace.yaml.
+  - "apps/*"
+  - "apps/sdkwork-dtupay-portal-pc/packages/*"
+  # SDKWork ecosystem siblings joined for DEPENDENCY RESOLUTION only. They must
+  # sit beside this repository (`../sdkwork-*`) and are consumed with
+  # `workspace:*` from the importing package (PNPM_WORKSPACE_DEPENDENCY_SPEC.md).
+  # The shared SDK runtime package owns runtime-env base-URL resolution
+  # (`BROWSER_RUNTIME_ENV_SPEC.md` section 5).
+  - "../sdkwork-sdk-commons/sdkwork-sdk-common-typescript"
+
+catalogs:
+  default:
+    react: 19.2.8
+    react-dom: 19.2.8
+    "@types/react": 19.2.18
+    "@types/react-dom": 19.2.5
+    "@vitejs/plugin-react": ^5.0.4
+    typescript: ^6.0.3
+    vite: 8.2.2
+    vitest: ^4.1.11
+
+linkWorkspacePackages: true
+
+onlyBuiltDependencies:
+  - esbuild

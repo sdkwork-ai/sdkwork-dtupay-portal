@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "kind": "sdkwork.component.spec",
+  "component": {
+    "name": "@sdkwork/dtupay-portal-pc-shell",
+    "displayName": "SDKWork DTU Pay Portal PC Shell",
+    "version": "0.1.0",
+    "type": "node-package",
+    "root": "sdkwork-dtupay-portal/apps/sdkwork-dtupay-portal-pc/packages/sdkwork-dtupay-portal-pc-shell",
+    "domain": "dtupay-portal",
+    "capability": "ui-shell",
+    "surface": "app",
+    "languages": [
+      "typescript",
+      "tsx"
+    ],
+    "generated": false,
+    "private": true,
+    "status": "active",
+    "manifests": [
+      "package.json",
+      "specs/component.spec.json"
+    ]
+  },
+  "canonicalSpecs": [
+    {
+      "file": "COMPONENT_SPEC.md",
+      "path": "../../../../../sdkwork-specs/COMPONENT_SPEC.md",
+      "purpose": "Component contract and local spec system."
+    },
+    {
+      "file": "APP_PC_ARCHITECTURE_SPEC.md",
+      "path": "../../../../../sdkwork-specs/APP_PC_ARCHITECTURE_SPEC.md",
+      "purpose": "PC package taxonomy, surfaces, and boundaries."
+    },
+    {
+      "file": "APP_PC_REACT_UI_SPEC.md",
+      "path": "../../../../../sdkwork-specs/APP_PC_REACT_UI_SPEC.md",
+      "purpose": "React package UI boundary."
+    },
+    {
+      "file": "ICON_SPEC.md",
+      "path": "../../../../../sdkwork-specs/ICON_SPEC.md",
+      "purpose": "Navigation icon roles when navigation gains icons."
+    }
+  ],
+  "contracts": {
+    "layerRole": "frontend-shell",
+    "publicExports": [
+      "."
+    ],
+    "providedPorts": [
+      {
+        "name": "portalAppShell",
+        "export": "."
+      }
+    ],
+    "requiredPorts": [
+      {
+        "name": "portalRuntimeConfig",
+        "from": "@sdkwork/dtupay-portal-pc-core"
+      },
+      {
+        "name": "portalUiPrimitives",
+        "from": "@sdkwork/dtupay-portal-pc-commons"
+      }
+    ],
+    "runtimeEntrypoints": [],
+    "routeManifest": null,
+    "sdkClients": [],
+    "sdkDependencies": [],
+    "permissionComposition": {
+      "inheritFrom": "agent.app.config.json#backend.accessTokenPermissionScope",
+      "note": "The shell renders navigation only; permission enforcement stays server-side."
+    },
+    "dependencyApiExports": [],
+    "dependencyApiSurfaces": [],
+    "events": [],
+    "configKeys": []
+  },
+  "integration": {
+    "authority": "Root SDKWork specs remain authoritative.",
+    "dependencyPolicy": "The shell imports core and commons by package name only.",
+    "sdkPolicy": "This package never accesses an SDK."
+  },
+  "verification": {
+    "commands": [
+      "pnpm --filter @sdkwork/dtupay-portal-pc typecheck"
+    ]
+  },
+  "metadata": {
+    "standardVersion": "2026-12-12",
+    "runtimeFamily": "web"
+  }
+}

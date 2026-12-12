@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "kind": "sdkwork.pc-architecture.spec",
+  "application": "sdkwork-dtupay-portal",
+  "appRoot": "apps/sdkwork-dtupay-portal-pc",
+  "packagePrefix": "sdkwork-dtupay-portal-pc",
+  "surfaces": {
+    "app": {
+      "packages": [
+        "sdkwork-dtupay-portal-pc-core",
+        "sdkwork-dtupay-portal-pc-commons",
+        "sdkwork-dtupay-portal-pc-shell"
+      ],
+      "routeOwner": "src/bootstrap/routes.ts"
+    },
+    "console": {
+      "packages": [],
+      "note": "Reserved for sdkwork-dtupay-portal-pc-console-* packages."
+    },
+    "admin": {
+      "packages": [],
+      "note": "Reserved for sdkwork-dtupay-portal-pc-admin-* packages."
+    }
+  },
+  "dependencyDirection": [
+    "sdkwork-dtupay-portal-pc-commons",
+    "sdkwork-dtupay-portal-pc-core",
+    "sdkwork-dtupay-portal-pc-shell",
+    "app-root src"
+  ],
+  "hostPackages": [],
+  "authority": [
+    "../../../sdkwork-specs/APP_PC_ARCHITECTURE_SPEC.md",
+    "../../../sdkwork-specs/APP_CLIENT_ARCHITECTURE_ALIGNMENT_SPEC.md"
+  ]
+}

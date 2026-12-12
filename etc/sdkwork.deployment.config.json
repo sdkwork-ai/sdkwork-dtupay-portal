@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "kind": "sdkwork.deployment-index",
+  "application": "sdkwork-dtupay-portal",
+  "applicationCode": "dtupay-portal",
+  "appKey": "sdkwork-dtupay-portal",
+  "topology": "../specs/topology.spec.json",
+  "defaultProfile": "standalone.development",
+  "supportedDeploymentProfiles": [
+    "standalone",
+    "cloud"
+  ],
+  "defaultDeploymentProfile": "standalone",
+  "environments": {
+    "development": {
+      "applicationOrigin": "http://127.0.0.1:5212",
+      "cloudApiBaseUrl": "https://api-dev.sdkwork.com"
+    },
+    "test": {
+      "applicationOrigin": "https://dtupay-test.sdkwork.com",
+      "cloudApiBaseUrl": "https://api-test.sdkwork.com"
+    },
+    "staging": {
+      "applicationOrigin": "https://dtupay-staging.sdkwork.com",
+      "cloudApiBaseUrl": "https://api-staging.sdkwork.com"
+    },
+    "demo": {
+      "applicationOrigin": "https://dtupay-demo.sdkwork.com",
+      "cloudApiBaseUrl": "https://api-demo.sdkwork.com"
+    },
+    "production": {
+      "applicationOrigin": "https://dtupay.sdkwork.com",
+      "cloudApiBaseUrl": "https://api.sdkwork.com"
+    }
+  }
+}

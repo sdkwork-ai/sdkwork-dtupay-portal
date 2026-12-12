@@ -1,0 +1,62 @@
+{
+  "name": "sdkwork-dtupay-portal",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "DTU Pay Portal — pure front-end PC browser application (no Rust backend, no desktop host).",
+  "packageManager": "pnpm@12.4.1",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "pnpm dev:standalone",
+    "dev:standalone": "node scripts/dev-browser.mjs --architecture pc --deployment-profile standalone --environment development",
+    "dev:cloud": "node scripts/dev-browser.mjs --architecture pc --deployment-profile cloud --environment development",
+    "stop": "node scripts/stop.mjs",
+    "build": "pnpm build:pc:prod",
+    "build:pc:dev": "node ../sdkwork-specs/tools/build-browser-client.mjs --root . --architecture pc --environment dev",
+    "build:pc:dev:cloud": "node ../sdkwork-specs/tools/build-browser-client.mjs --root . --architecture pc --environment dev --deployment-profile cloud",
+    "build:pc:test": "node ../sdkwork-specs/tools/build-browser-client.mjs --root . --architecture pc --environment test",
+    "build:pc:test:cloud": "node ../sdkwork-specs/tools/build-browser-client.mjs --root . --architecture pc --environment test --deployment-profile cloud",
+    "build:pc:staging": "node ../sdkwork-specs/tools/build-browser-client.mjs --root . --architecture pc --environment staging",
+    "build:pc:staging:cloud": "node ../sdkwork-specs/tools/build-browser-client.mjs --root . --architecture pc --environment staging --deployment-profile cloud",
+    "build:pc:demo": "node ../sdkwork-specs/tools/build-browser-client.mjs --root . --architecture pc --environment demo",
+    "build:pc:demo:cloud": "node ../sdkwork-specs/tools/build-browser-client.mjs --root . --architecture pc --environment demo --deployment-profile cloud",
+    "build:pc:prod": "node ../sdkwork-specs/tools/build-browser-client.mjs --root . --architecture pc --environment prod",
+    "build:pc:prod:cloud": "node ../sdkwork-specs/tools/build-browser-client.mjs --root . --architecture pc --environment prod --deployment-profile cloud",
+    "typecheck": "pnpm --filter @sdkwork/dtupay-portal-pc typecheck",
+    "test": "pnpm --filter @sdkwork/dtupay-portal-pc test",
+    "lint": "pnpm typecheck",
+    "check": "node scripts/check.mjs",
+    "verify": "pnpm check && pnpm typecheck && pnpm test",
+    "clean": "node scripts/clean.mjs",
+    "check:workspace": "node ../sdkwork-specs/tools/check-workspace-layout.mjs --root .",
+    "check:baseline": "node ../sdkwork-specs/tools/audit-repository-baseline.mjs --root .",
+    "check:agents": "node ../sdkwork-specs/tools/check-agent-workflow-standard.mjs --root .",
+    "check:docs": "node ../sdkwork-specs/tools/check-repository-docs-standard.mjs --root .",
+    "check:pnpm-script": "node ../sdkwork-specs/tools/check-pnpm-script-standard.mjs --root .",
+    "check:manifest": "node ../sdkwork-specs/tools/check-app-manifest-standard.mjs --root . --config apps/sdkwork-dtupay-portal-pc/agent.app.config.json",
+    "check:manifest:deploy": "node ../sdkwork-specs/tools/check-app-manifest-deployment-standard.mjs --root . --config apps/sdkwork-dtupay-portal-pc/agent.app.config.json",
+    "check:source-config": "node ../sdkwork-specs/tools/check-source-config-standard.mjs --root apps/sdkwork-dtupay-portal-pc --deployable",
+    "check:runtime-env": "node ../sdkwork-specs/tools/check-browser-runtime-env-standard.mjs --root .",
+    "check:build-scripts": "node ../sdkwork-specs/tools/check-browser-build-scripts.mjs --root .",
+    "check:dist-layout": "node ../sdkwork-specs/tools/check-browser-dist-layout.mjs --root apps/sdkwork-dtupay-portal-pc",
+    "check:apps-index": "node ../sdkwork-specs/tools/check-apps-directory-index.mjs --root .",
+    "check:frontend-only": "node ../sdkwork-specs/tools/check-frontend-only-no-rust-backend.mjs --root .",
+    "check:layering": "node ../sdkwork-specs/tools/check-application-layering.mjs --root .",
+    "check:gitignore": "node ../sdkwork-specs/tools/check-gitignore-standard.mjs --root .",
+    "check:agent-skills": "node ../sdkwork-specs/tools/check-agent-skills.mjs --root .",
+    "check:assets": "node ../sdkwork-specs/tools/check-app-assets-standard.mjs --root . --config apps/sdkwork-dtupay-portal-pc/agent.app.config.json",
+    "check:host-packages": "node ../sdkwork-specs/tools/check-client-host-packages.mjs --root apps/sdkwork-dtupay-portal-pc",
+    "check:vite-aliases": "node ../sdkwork-specs/tools/check-vite-workspace-aliases.mjs --root apps/sdkwork-dtupay-portal-pc",
+    "check:destructive-operation": "node ../sdkwork-specs/tools/sync-agent-destructive-operation-standard.mjs --root . --check"
+  },
+  "devDependencies": {
+    "typescript": "catalog:",
+    "vite": "catalog:",
+    "vitest": "catalog:"
+  },
+  "dependencies": {
+    "@sdkwork/sdk-common": "workspace:*"
+  }
+}

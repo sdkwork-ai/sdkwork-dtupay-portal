@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "kind": "sdkwork.component.spec",
+  "component": {
+    "name": "@sdkwork/dtupay-portal-pc-commons",
+    "displayName": "SDKWork DTU Pay Portal PC Commons",
+    "version": "0.1.0",
+    "type": "node-package",
+    "root": "sdkwork-dtupay-portal/apps/sdkwork-dtupay-portal-pc/packages/sdkwork-dtupay-portal-pc-commons",
+    "domain": "dtupay-portal",
+    "capability": "ui-commons",
+    "surface": "app",
+    "languages": [
+      "typescript",
+      "tsx"
+    ],
+    "generated": false,
+    "private": true,
+    "status": "active",
+    "manifests": [
+      "package.json",
+      "specs/component.spec.json"
+    ]
+  },
+  "canonicalSpecs": [
+    {
+      "file": "COMPONENT_SPEC.md",
+      "path": "../../../../../sdkwork-specs/COMPONENT_SPEC.md",
+      "purpose": "Component contract and local spec system."
+    },
+    {
+      "file": "CODE_STYLE_SPEC.md",
+      "path": "../../../../../sdkwork-specs/CODE_STYLE_SPEC.md",
+      "purpose": "Code organization for authored source."
+    },
+    {
+      "file": "APP_PC_REACT_UI_SPEC.md",
+      "path": "../../../../../sdkwork-specs/APP_PC_REACT_UI_SPEC.md",
+      "purpose": "PC React package UI boundary."
+    },
+    {
+      "file": "UI_ARCHITECTURE_SPEC.md",
+      "path": "../../../../../sdkwork-specs/UI_ARCHITECTURE_SPEC.md",
+      "purpose": "UI architecture selection and package-family ownership."
+    },
+    {
+      "file": "FRONTEND_SPEC.md",
+      "path": "../../../../../sdkwork-specs/FRONTEND_SPEC.md",
+      "purpose": "UI-service-SDK layering."
+    }
+  ],
+  "contracts": {
+    "layerRole": "frontend-commons",
+    "publicExports": [
+      "."
+    ],
+    "providedPorts": [
+      {
+        "name": "portalUiPrimitives",
+        "export": "."
+      }
+    ],
+    "requiredPorts": [],
+    "runtimeEntrypoints": [],
+    "routeManifest": null,
+    "sdkClients": [],
+    "sdkDependencies": [],
+    "permissionComposition": {
+      "inheritFrom": "agent.app.config.json#backend.accessTokenPermissionScope",
+      "note": "The commons package owns no permission surface."
+    },
+    "dependencyApiExports": [],
+    "dependencyApiSurfaces": [],
+    "events": [],
+    "configKeys": []
+  },
+  "integration": {
+    "authority": "Root SDKWork specs remain authoritative.",
+    "dependencyPolicy": "Consumers depend on the declared public exports, never on private src paths.",
+    "sdkPolicy": "This package never accesses an SDK."
+  },
+  "verification": {
+    "commands": [
+      "pnpm --filter @sdkwork/dtupay-portal-pc typecheck"
+    ]
+  },
+  "metadata": {
+    "standardVersion": "2026-12-12",
+    "runtimeFamily": "web"
+  }
+}

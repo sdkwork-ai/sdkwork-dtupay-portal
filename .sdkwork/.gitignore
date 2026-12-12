@@ -1,0 +1,6 @@
+local/
+tmp/
+cache/
+secrets/
+runtime/
+manual-backups/

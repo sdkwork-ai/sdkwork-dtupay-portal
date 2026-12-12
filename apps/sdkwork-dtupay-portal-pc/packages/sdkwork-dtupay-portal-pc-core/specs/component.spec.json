@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "kind": "sdkwork.component.spec",
+  "component": {
+    "name": "@sdkwork/dtupay-portal-pc-core",
+    "displayName": "SDKWork DTU Pay Portal PC Core",
+    "version": "0.1.0",
+    "type": "node-package",
+    "root": "sdkwork-dtupay-portal/apps/sdkwork-dtupay-portal-pc/packages/sdkwork-dtupay-portal-pc-core",
+    "domain": "dtupay-portal",
+    "capability": "runtime-core",
+    "surface": "app",
+    "languages": [
+      "typescript"
+    ],
+    "generated": false,
+    "private": true,
+    "status": "active",
+    "manifests": [
+      "package.json",
+      "specs/component.spec.json"
+    ]
+  },
+  "canonicalSpecs": [
+    {
+      "file": "COMPONENT_SPEC.md",
+      "path": "../../../../../sdkwork-specs/COMPONENT_SPEC.md",
+      "purpose": "Component contract and local spec system."
+    },
+    {
+      "file": "CODE_STYLE_SPEC.md",
+      "path": "../../../../../sdkwork-specs/CODE_STYLE_SPEC.md",
+      "purpose": "Code organization for authored source."
+    },
+    {
+      "file": "NAMING_SPEC.md",
+      "path": "../../../../../sdkwork-specs/NAMING_SPEC.md",
+      "purpose": "Canonical naming for the package and its exports."
+    },
+    {
+      "file": "TYPESCRIPT_CODE_SPEC.md",
+      "path": "../../../../../sdkwork-specs/TYPESCRIPT_CODE_SPEC.md",
+      "purpose": "TypeScript language authority."
+    },
+    {
+      "file": "APP_PC_ARCHITECTURE_SPEC.md",
+      "path": "../../../../../sdkwork-specs/APP_PC_ARCHITECTURE_SPEC.md",
+      "purpose": "PC package taxonomy, surfaces, and boundaries."
+    },
+    {
+      "file": "BROWSER_RUNTIME_ENV_SPEC.md",
+      "path": "../../../../../sdkwork-specs/BROWSER_RUNTIME_ENV_SPEC.md",
+      "purpose": "Runtime document contract consumed by the environment parser."
+    }
+  ],
+  "contracts": {
+    "layerRole": "frontend-core",
+    "publicExports": [
+      "."
+    ],
+    "providedPorts": [
+      {
+        "name": "portalRuntimeConfig",
+        "export": "."
+      },
+      {
+        "name": "portalRouteTable",
+        "export": "."
+      }
+    ],
+    "requiredPorts": [],
+    "runtimeEntrypoints": [],
+    "routeManifest": null,
+    "sdkClients": [],
+    "sdkDependencies": [],
+    "permissionComposition": {
+      "inheritFrom": "agent.app.config.json#backend.accessTokenPermissionScope",
+      "note": "The app root manifest owns the permission composition."
+    },
+    "dependencyApiExports": [],
+    "dependencyApiSurfaces": [],
+    "events": [],
+    "configKeys": [
+      "appApiBaseUrl",
+      "openApiBaseUrl",
+      "deploymentProfile",
+      "environment",
+      "profileId",
+      "runtimeTarget"
+    ]
+  },
+  "integration": {
+    "authority": "Root SDKWork specs remain authoritative.",
+    "dependencyPolicy": "Consumers depend on the declared public exports, never on private src paths.",
+    "sdkPolicy": "This package never constructs an SDK client; bootstrap owns client construction."
+  },
+  "verification": {
+    "commands": [
+      "pnpm --filter @sdkwork/dtupay-portal-pc typecheck",
+      "pnpm --filter @sdkwork/dtupay-portal-pc test"
+    ]
+  },
+  "metadata": {
+    "standardVersion": "2026-12-12",
+    "runtimeFamily": "web"
+  },
+  "composition": {
+    "consumerIntegrationsExempt": true,
+    "reason": "No dependency SDK family is composed yet; remove this exemption when generated SDK clients are wired through the app boundary."
+  }
+}

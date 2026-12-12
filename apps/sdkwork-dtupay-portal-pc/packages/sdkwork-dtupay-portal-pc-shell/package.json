@@ -1,0 +1,22 @@
+{
+  "name": "@sdkwork/dtupay-portal-pc-shell",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Application frame, header, and footer for the DTU Pay portal.",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "import": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  },
+  "dependencies": {
+    "@sdkwork/dtupay-portal-pc-commons": "workspace:*",
+    "@sdkwork/dtupay-portal-pc-core": "workspace:*",
+    "react": "catalog:"
+  },
+  "scripts": {
+    "typecheck": "tsc -p ../../tsconfig.json --noEmit"
+  }
+}

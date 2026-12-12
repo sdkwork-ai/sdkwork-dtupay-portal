@@ -1,0 +1,17 @@
+{
+  "name": "@sdkwork/dtupay-portal-pc-core",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Runtime configuration, route identity, and host-neutral utilities for the DTU Pay portal.",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "import": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  },
+  "scripts": {
+    "typecheck": "tsc -p ../../tsconfig.json --noEmit"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "kind": "sdkwork.oem.surface-config-set",
+  "oem": {
+    "key": "aidaxuesheng",
+    "domain": "aidaxuesheng.com",
+    "bindingSha256": "12e91c2adfe6f93cd69910aa11e020189964ef24fce99b43ae0e89ecbad1beed",
+    "bindingPath": "etc/oem/aidaxuesheng/oem.json"
+  },
+  "files": [
+    {
+      "file": "aidaxuesheng.com.sdkwork-dtupay-portal-pc.cloud.demo.env",
+      "format": "vite",
+      "profileId": "cloud.demo",
+      "runtimeTarget": "browser",
+      "sha256": "de4bf91187b3b1d05e7ca0a5bdfb72e3ae177342fed7c465c2abf43ac8918fcd",
+      "surfaceId": "sdkwork-dtupay-portal-pc"
+    },
+    {
+      "file": "aidaxuesheng.com.sdkwork-dtupay-portal-pc.cloud.development.env",
+      "format": "vite",
+      "profileId": "cloud.development",
+      "runtimeTarget": "browser",
+      "sha256": "b0a2b9f728183999bd10f3146c573b334eded5b5511f825e42d71d12255f64ed",
+      "surfaceId": "sdkwork-dtupay-portal-pc"
+    },
+    {
+      "file": "aidaxuesheng.com.sdkwork-dtupay-portal-pc.cloud.production.env",
+      "format": "vite",
+      "profileId": "cloud.production",
+      "runtimeTarget": "browser",
+      "sha256": "8b4542b274a0482aee5424fd1bdcdb584b8bdb966e8c507da714a18ab69c0d8b",
+      "surfaceId": "sdkwork-dtupay-portal-pc"
+    },
+    {
+      "file": "aidaxuesheng.com.sdkwork-dtupay-portal-pc.cloud.staging.env",
+      "format": "vite",
+      "profileId": "cloud.staging",
+      "runtimeTarget": "browser",
+      "sha256": "3a3d9d91fde25f1974893c9dccf504216e527f3e848c6fe0cc4cddc8531694f1",
+      "surfaceId": "sdkwork-dtupay-portal-pc"
+    },
+    {
+      "file": "aidaxuesheng.com.sdkwork-dtupay-portal-pc.cloud.test.env",
+      "format": "vite",
+      "profileId": "cloud.test",
+      "runtimeTarget": "browser",
+      "sha256": "8d0032a30b28595e966c08bfb2e1fc60266ea0ac10d3f5f3bc7670a21f914edf",
+      "surfaceId": "sdkwork-dtupay-portal-pc"
+    },
+    {
+      "file": "aidaxuesheng.com.sdkwork-dtupay-portal-pc.standalone.demo.env",
+      "format": "vite",
+      "profileId": "standalone.demo",
+      "runtimeTarget": "browser",
+      "sha256": "b8413eb13790e42dc401bd97513c21e4cbff896da367eb0742799eccfe28bc30",
+      "surfaceId": "sdkwork-dtupay-portal-pc"
+    },
+    {
+      "file": "aidaxuesheng.com.sdkwork-dtupay-portal-pc.standalone.development.env",
+      "format": "vite",
+      "profileId": "standalone.development",
+      "runtimeTarget": "browser",
+      "sha256": "8b31878448019345cd32ef42040808ee20f5731ef22daa4f6b530705cd2d49d2",
+      "surfaceId": "sdkwork-dtupay-portal-pc"
+    },
+    {
+      "file": "aidaxuesheng.com.sdkwork-dtupay-portal-pc.standalone.production.env",
+      "format": "vite",
+      "profileId": "standalone.production",
+      "runtimeTarget": "browser",
+      "sha256": "2839ea6ab10c4fd313806b138663f9182cf061b26f7e999b35bf2772e967aa0b",
+      "surfaceId": "sdkwork-dtupay-portal-pc"
+    },
+    {
+      "file": "aidaxuesheng.com.sdkwork-dtupay-portal-pc.standalone.staging.env",
+      "format": "vite",
+      "profileId": "standalone.staging",
+      "runtimeTarget": "browser",
+      "sha256": "52cfdc46e08b3d20a3497fd6fd6d51a467e9797228a4e1791e46200e8610f6f5",
+      "surfaceId": "sdkwork-dtupay-portal-pc"
+    },
+    {
+      "file": "aidaxuesheng.com.sdkwork-dtupay-portal-pc.standalone.test.env",
+      "format": "vite",
+      "profileId": "standalone.test",
+      "runtimeTarget": "browser",
+      "sha256": "dd34e3d9e7b24dbf7ec658d30063f41ca2f0e2502a0281fb0fcff3ffb654af7f",
+      "surfaceId": "sdkwork-dtupay-portal-pc"
+    }
+  ]
+}

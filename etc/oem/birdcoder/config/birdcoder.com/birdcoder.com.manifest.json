@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "kind": "sdkwork.oem.surface-config-set",
+  "oem": {
+    "key": "birdcoder",
+    "domain": "birdcoder.com",
+    "bindingSha256": "8cedf3c23fba3420e0f858074ac02464dcbe9bdeb7ea62077fcec4f66b3e0818",
+    "bindingPath": "etc/oem/birdcoder/oem.json"
+  },
+  "files": [
+    {
+      "file": "birdcoder.com.sdkwork-dtupay-portal-pc.cloud.demo.env",
+      "format": "vite",
+      "profileId": "cloud.demo",
+      "runtimeTarget": "browser",
+      "sha256": "e087cec68dae1c89b190387fa421fc9902778b9acf0e88e8b5cb82fd9e30ff53",
+      "surfaceId": "sdkwork-dtupay-portal-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-dtupay-portal-pc.cloud.development.env",
+      "format": "vite",
+      "profileId": "cloud.development",
+      "runtimeTarget": "browser",
+      "sha256": "b56547d78841c4f4a71cf933e73305345348a6105b253b959a20260e1dd80d67",
+      "surfaceId": "sdkwork-dtupay-portal-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-dtupay-portal-pc.cloud.production.env",
+      "format": "vite",
+      "profileId": "cloud.production",
+      "runtimeTarget": "browser",
+      "sha256": "da1dea6ca5c1ddbf5319bc131564990dbe3b87b608606e1f43fffe1783fc3152",
+      "surfaceId": "sdkwork-dtupay-portal-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-dtupay-portal-pc.cloud.staging.env",
+      "format": "vite",
+      "profileId": "cloud.staging",
+      "runtimeTarget": "browser",
+      "sha256": "03ea58edc96c396ba9ee99975e6b099b5058e7bb001e342ec881ef850816608b",
+      "surfaceId": "sdkwork-dtupay-portal-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-dtupay-portal-pc.cloud.test.env",
+      "format": "vite",
+      "profileId": "cloud.test",
+      "runtimeTarget": "browser",
+      "sha256": "40f250cacc8b021a04661bd5892ed8f6bc50d975807269563851bcc1927bbbc5",
+      "surfaceId": "sdkwork-dtupay-portal-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-dtupay-portal-pc.standalone.demo.env",
+      "format": "vite",
+      "profileId": "standalone.demo",
+      "runtimeTarget": "browser",
+      "sha256": "19eb842f55f5260c5bd8fe0697a13aada3363ebb8884fa3259d217e38b0cd56d",
+      "surfaceId": "sdkwork-dtupay-portal-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-dtupay-portal-pc.standalone.development.env",
+      "format": "vite",
+      "profileId": "standalone.development",
+      "runtimeTarget": "browser",
+      "sha256": "4a403da2973315fb4e4bd0b643cc128915ecffe1f44b8b3a3847194b0cc48f69",
+      "surfaceId": "sdkwork-dtupay-portal-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-dtupay-portal-pc.standalone.production.env",
+      "format": "vite",
+      "profileId": "standalone.production",
+      "runtimeTarget": "browser",
+      "sha256": "1a152c8c47f71f87067de42a8610c479a6b17a46022b8f23afdf0c4d40eabbff",
+      "surfaceId": "sdkwork-dtupay-portal-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-dtupay-portal-pc.standalone.staging.env",
+      "format": "vite",
+      "profileId": "standalone.staging",
+      "runtimeTarget": "browser",
+      "sha256": "9733a7c77254e2fe46f72c5a145fe2614f757dfdb74023687f9e53b5efe3dab1",
+      "surfaceId": "sdkwork-dtupay-portal-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-dtupay-portal-pc.standalone.test.env",
+      "format": "vite",
+      "profileId": "standalone.test",
+      "runtimeTarget": "browser",
+      "sha256": "fe9cda7fcf3b0c4eb7bf46c28c90173cadcb75d4b72ce2b9ca00773d3f045252",
+      "surfaceId": "sdkwork-dtupay-portal-pc"
+    }
+  ]
+}

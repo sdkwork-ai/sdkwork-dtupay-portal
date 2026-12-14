@@ -13,10 +13,12 @@
   },
   "dependencies": {
     "@sdkwork/dtupay-portal-pc-commons": "workspace:*",
-    "@sdkwork/dtupay-portal-pc-core": "workspace:*",
-    "react": "catalog:"
+    "@sdkwork/dtupay-portal-pc-core": "workspace:*"
   },
   "scripts": {
     "typecheck": "tsc -p ../../tsconfig.json --noEmit"
+  },
+  "peerDependencies": {
+    "react": "catalog:"
   }
 }

@@ -23,9 +23,8 @@ catalogs:
     vitest: ^4.1.11
 
 linkWorkspacePackages: true
-
-onlyBuiltDependencies:
-  - esbuild
 overrides:
   react: 19.3.1
   react-dom: 19.3.1
+allowBuilds:
+  esbuild: true

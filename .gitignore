@@ -44,3 +44,12 @@ desktop.ini
 
 *.log
 .env
+
+# Baseline local scratch and secret material
+.cache/
+tmp/
+temp/
+*.tmp
+*.temp
+*.pem
+*.key

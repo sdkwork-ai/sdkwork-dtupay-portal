@@ -61,3 +61,7 @@ temp/
 .next/
 build/
 target/
+
+# IDE and package-manager local state
+.idea/
+.vscode/

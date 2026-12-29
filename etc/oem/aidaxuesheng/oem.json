@@ -75,8 +75,8 @@
   },
   "surfaces": {
     "sdkwork-dtupay-portal-pc": {
-      "deployApplicationId": "390912816762064896",
-      "deployApplicationUuid": "b2155a4d-380e-4d75-b80b-ed6f41b9683c"
+      "deployApplicationId": "396339511740600320",
+      "deployApplicationUuid": "b2e46119-c5a0-4729-9489-e8348e1d8d8c"
     }
   },
   "tokens": {
@@ -86,7 +86,7 @@
     "ownershipScope": "TENANT"
   },
   "repository": {
-    "deployApplicationId": "390913018843631616",
-    "deployApplicationUuid": "9a73a291-3497-41fe-96dd-5e35b4662ac2"
+    "deployApplicationId": "396339512956948480",
+    "deployApplicationUuid": "0ab5735c-e87f-4c42-8d46-c48eb1f0d8cf"
   }
 }
